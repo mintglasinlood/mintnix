@@ -1,0 +1,2 @@
+# mintnix
+Mints NixOs configuration
